@@ -1,9 +1,21 @@
 ## Hi there 👋
+### 基本信息
+我是一个中国学生，不常用GitHub。  
+有时做小项目。👯  
+绝大部分时候使用`C++`与`raylib`、`SDL2`、`QT6`。  
+### 联系
+`微信`:忘了  
+`邮箱`:yumeiingfromgeji@outlook.com
+### 趣事
+无吧……  
 
+---
+本文于`2026/08/03`杜撰，是我开始注意形象的一年。🤔  
+请注意更新。🌱
 <!--
 **yumeiing/yumeiing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Here   are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
