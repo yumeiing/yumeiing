@@ -6,7 +6,7 @@
 ### 联系[^联系顺序]
 
 `bilibili`:https://space.bilibili.com/3461568576620995  
-`微信`:[忘了](https://example.com)  
+`微信`:忘了   
 `邮箱`:yumeiingfromgeji@outlook.com
 ### 趣事
 无吧……  
